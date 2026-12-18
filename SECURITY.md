@@ -13,7 +13,7 @@
 To report a vulnerability:
 
 1. **Email**: security@example.com (replace with your actual contact)
-2. **GitHub Private Vulnerability Reporting**: Use the [Security Advisory](https://github.com/YOUR_USERNAME/browser-privacy-security-auditor/security/advisories/new) feature.
+2. **GitHub Private Vulnerability Reporting**: Use the [Security Advisory](https://github.com/swanujv-hash/browser-privacy-security-auditor/security/advisories/new) feature.
 
 Please include:
 - Description of the vulnerability

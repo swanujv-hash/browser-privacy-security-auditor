@@ -1,7 +1,7 @@
 # Browser Privacy and Security Auditor (BPSA)
 
-[![CI](https://github.com/YOUR_USERNAME/browser-privacy-security-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/browser-privacy-security-auditor/actions)
-[![Security](https://github.com/YOUR_USERNAME/browser-privacy-security-auditor/actions/workflows/security.yml/badge.svg)](https://github.com/YOUR_USERNAME/browser-privacy-security-auditor/actions)
+[![CI](https://github.com/swanujv-hash/browser-privacy-security-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/swanujv-hash/browser-privacy-security-auditor/actions)
+[![Security](https://github.com/swanujv-hash/browser-privacy-security-auditor/actions/workflows/security.yml/badge.svg)](https://github.com/swanujv-hash/browser-privacy-security-auditor/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A professional, open-source toolkit for auditing browser privacy and website security. Analyses **TLS/HTTPS**, **security headers**, **Content-Security-Policy**, **cookie attributes**, **privacy trackers**, and **browser fingerprinting** — all running locally on your machine.
@@ -38,7 +38,7 @@ A professional, open-source toolkit for auditing browser privacy and website sec
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/browser-privacy-security-auditor.git
+git clone https://github.com/swanujv-hash/browser-privacy-security-auditor.git
 cd browser-privacy-security-auditor
 
 # Install all dependencies
