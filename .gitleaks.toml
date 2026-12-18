@@ -1,0 +1,30 @@
+# Gitleaks Configuration
+# https://github.com/gitleaks/gitleaks
+
+title = "BPSA Gitleaks Config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+description = "Generic API Key"
+id = "generic-api-key"
+regex = '''(?i)(api[_-]?key|apikey|api[_-]?token|access[_-]?token|auth[_-]?token|secret[_-]?key)['"\\s]*[:=]['"\\s]*[a-zA-Z0-9_\\-]{16,}'''
+tags = ["key", "API"]
+
+[allowlist]
+description = "Allowlist for false positives"
+paths = [
+  '''\.git''',
+  '''node_modules''',
+  '''dist''',
+  '''\.env\.example''',
+  '''SECURITY\.md''',
+  '''README\.md''',
+]
+regexes = [
+  # Placeholder values
+  '''your[_-]?api[_-]?key[_-]?here''',
+  '''example[_-]?token''',
+  '''<your[_-]?.*>''',
+]

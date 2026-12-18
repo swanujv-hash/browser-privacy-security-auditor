@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CSP: only allow own scripts -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <title>BPSA – Privacy & Security Auditor</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-brand">
+      <img src="icons/icon48.png" alt="BPSA" class="brand-icon" width="24" height="24">
+      <span class="brand-name">BPSA</span>
+    </div>
+    <span class="header-subtitle">Privacy &amp; Security Auditor</span>
+  </header>
+
+  <main class="main">
+    <!-- Score card -->
+    <section class="score-card" id="scoreCard">
+      <div class="score-circle" id="scoreCircle">
+        <span class="score-value" id="scoreValue">--</span>
+        <span class="score-label">/ 100</span>
+      </div>
+      <div class="score-meta">
+        <div class="grade" id="gradeDisplay">?</div>
+        <div class="site-url" id="siteUrl">Loading…</div>
+      </div>
+    </section>
+
+    <!-- Loading state -->
+    <section class="loading" id="loadingSection">
+      <div class="spinner"></div>
+      <p>Analysing page…</p>
+    </section>
+
+    <!-- Error state -->
+    <section class="error-section hidden" id="errorSection">
+      <p id="errorMessage" class="error-text"></p>
+    </section>
+
+    <!-- Category badges -->
+    <section class="badges hidden" id="badgesSection">
+      <div class="badge-row">
+        <span class="badge" id="badgeTLS">TLS</span>
+        <span class="badge" id="badgeHeaders">Headers</span>
+        <span class="badge" id="badgeCSP">CSP</span>
+        <span class="badge" id="badgeCookies">Cookies</span>
+        <span class="badge" id="badgeTrackers">Trackers</span>
+      </div>
+    </section>
+
+    <!-- Findings list -->
+    <section class="findings hidden" id="findingsSection">
+      <h2 class="section-title">Findings</h2>
+      <ul class="findings-list" id="findingsList"></ul>
+    </section>
+
+    <!-- No issues -->
+    <section class="clean hidden" id="cleanSection">
+      <div class="clean-icon">✓</div>
+      <p>No issues detected!</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <button class="btn-link" id="openDashboard">Open Full Dashboard</button>
+    <button class="btn-link" id="rerunAudit">Re-run Audit</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

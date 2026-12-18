@@ -1,0 +1,10 @@
+{
+  "name": "@bpsa/extension",
+  "version": "1.0.0",
+  "description": "Manifest V3 browser extension for real-time privacy and security auditing",
+  "scripts": {
+    "build": "echo 'Extension uses plain JS/HTML – no build step required'",
+    "package": "cd public && zip -r ../dist/bpsa-extension.zip . --exclude '*.map'"
+  },
+  "license": "MIT"
+}
